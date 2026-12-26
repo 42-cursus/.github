@@ -10,7 +10,7 @@ Names without a link are private.
 
 - [libft](https://github.com/42-cursus/libft): C library
 - [ft-printf](https://github.com/42-cursus/ft-printf): printf rewrite
-- `get-next-line`: Read a file descriptor line by line
+- [get-next-line](https://github.com/42-cursus/get-next-line): Read a file descriptor line by line
 - [push-swap](https://github.com/42-cursus/push-swap): Stack sorting
 - [cpp](https://github.com/42-cursus/cpp): C++ modules
 
@@ -28,7 +28,7 @@ Names without a link are private.
 
 ### System administration and DevOps
 
-- `born2beroot`: Server setup
+- [born2beroot](https://github.com/42-cursus/born2beroot): Server setup
 - `inception`: Docker infrastructure
 - `inception-of-things`: Kubernetes and GitOps
 
@@ -43,13 +43,13 @@ Names without a link are private.
 - [web-discovery](https://github.com/42-cursus/web-discovery): Web discovery piscine
 - `transcendence`: Web application, final common core project
 - [mobile-piscine](https://github.com/42-cursus/mobile-piscine): Weather and diary apps with Expo / React Native
-- `swifty-companion`: 42 student profile viewer
-- `tokenizer`: Solidity token
-- `tokenize-art`: NFT and smart contracts
+- [swifty-companion](https://github.com/42-cursus/swifty-companion): 42 student profile viewer
+- [tokenizer](https://github.com/42-cursus/tokenizer): Solidity token
+- [tokenize-art](https://github.com/42-cursus/tokenize-art): NFT and smart contracts
 
 ### Piscine: where it all started
 
-- `piscine`: C piscine
+- [piscine](https://github.com/42-cursus/piscine): C piscine
 
 ### Side quest
 
