@@ -9,21 +9,21 @@ Names without a link are private.
 ### C and algorithms
 
 - [libft](https://github.com/42-cursus/libft): C library
-- `ft-printf`: printf rewrite
+- [ft-printf](https://github.com/42-cursus/ft-printf): printf rewrite
 - `get-next-line`: Read a file descriptor line by line
-- `push-swap`: Stack sorting
+- [push-swap](https://github.com/42-cursus/push-swap): Stack sorting
 - [cpp](https://github.com/42-cursus/cpp): C++ modules
 
 ### Unix and concurrency
 
 - `minitalk`: Messaging over signals
-- `pipex`: Shell pipes
+- [pipex](https://github.com/42-cursus/pipex): Shell pipes
 - [minishell](https://github.com/42-cursus/minishell): A small shell
 - [philosophers](https://github.com/42-cursus/philosophers): Threads and mutexes
 
 ### Graphics
 
-- `so-long`: Small 2D game
+- [so-long](https://github.com/42-cursus/so-long): Small 2D game
 - [cub3d](https://github.com/42-cursus/cub3d): Raycasting
 
 ### System administration and DevOps
