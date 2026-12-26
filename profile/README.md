@@ -54,5 +54,6 @@ From my first `malloc` to Kubernetes clusters: everything I built at 42 Lyon, se
 ### 🛠️ Side quest
 
 - [hgen](https://github.com/42-cursus/hgen): C prototype header generator, a tool from my cursus that I shared with other students
+- `c-project-template`: Starter for new C projects, with a Makefile, libft and a commit hook
 
 👋 More of my work: [github.com/maplepy](https://github.com/maplepy)
