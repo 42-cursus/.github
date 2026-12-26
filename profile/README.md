@@ -1,12 +1,12 @@
-# 42 School Projects
+# 👾 42 School Projects
 
-Projects I built at 42 Lyon: C and C++ fundamentals, Unix, networking, DevOps, security, web, mobile and Web3.
+From my first `malloc` to Kubernetes clusters: everything I built at 42 Lyon, segfaults included (mostly fixed).
 
-## Projects
+## 🗺️ The journey
 
-Projects without a link are private.
+🔒 Names without a link are private.
 
-**C and algorithms**
+### 🧱 C and algorithms
 
 - [libft](https://github.com/42-cursus/libft): C library
 - `ft-printf`: printf rewrite
@@ -14,31 +14,31 @@ Projects without a link are private.
 - `push-swap`: Stack sorting
 - [cpp](https://github.com/42-cursus/cpp): C++ modules
 
-**Unix and concurrency**
+### 🐚 Unix and concurrency
 
 - `minitalk`: Messaging over signals
 - `pipex`: Shell pipes
 - [minishell](https://github.com/42-cursus/minishell): A small shell
 - [philosophers](https://github.com/42-cursus/philosophers): Threads and mutexes
 
-**Graphics**
+### 🎮 Graphics
 
 - `so-long`: Small 2D game
 - [cub3d](https://github.com/42-cursus/cub3d): Raycasting
 
-**System administration and DevOps**
+### 🐳 System administration and DevOps
 
 - `born2beroot`: Server setup
 - `inception`: Docker infrastructure
 - `inception-of-things`: Kubernetes and GitOps
 
-**Networking and security**
+### 🕵️ Networking and security
 
 - `netpractice`: Network configuration
 - `irc`: IRC server and bot in C++98
 - `darkly`: Web security audit
 
-**Web, mobile and Web3**
+### 🚀 Web, mobile and Web3
 
 - [web-discovery](https://github.com/42-cursus/web-discovery): Web discovery piscine
 - `transcendence`: Web application, final common core project
@@ -47,8 +47,12 @@ Projects without a link are private.
 - `tokenizer`: Solidity token
 - `tokenize-art`: NFT and smart contracts
 
-**Piscine**
+### 🏊 Piscine: where it all started
 
 - `piscine`: C piscine
 
-More of my work: [github.com/maplepy](https://github.com/maplepy)
+### 🛠️ Side quest
+
+- [hgen](https://github.com/42-cursus/hgen): C prototype header generator, a tool from my cursus that I shared with other students
+
+👋 More of my work: [github.com/maplepy](https://github.com/maplepy)
