@@ -29,7 +29,7 @@ Names without a link are private.
 ### System administration and DevOps
 
 - [born2beroot](https://github.com/42-cursus/born2beroot): Server setup
-- `inception`: Docker infrastructure
+- [inception](https://github.com/42-cursus/inception): Docker infrastructure
 - `inception-of-things`: Kubernetes and GitOps
 
 ### Networking and security
@@ -54,6 +54,6 @@ Names without a link are private.
 ### Side quest
 
 - [hgen](https://github.com/42-cursus/hgen): C prototype header generator, a tool from my cursus that I shared with other students
-- `c-project-template`: Starter for new C projects, with a Makefile, libft and a commit hook
+- [c-project-template](https://github.com/42-cursus/c-project-template): Starter for new C projects, with a Makefile, libft and a commit hook
 
 More of my work: [github.com/maplepy](https://github.com/maplepy)
