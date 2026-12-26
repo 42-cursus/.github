@@ -17,4 +17,3 @@ A passionate learner and explorer in the realms of technology, constantly seekin
 - [cub3d](https://github.com/42-cursus/cub3d): Raycasting project
 - [mobile-piscine](https://github.com/42-cursus/mobile-piscine): Weather and diary apps with Expo / React Native
 - [web-discovery](https://github.com/42-cursus/web-discovery): Web discovery piscine
-- [testers](https://github.com/42-cursus/testers): Testers for school projects
