@@ -18,5 +18,3 @@ A passionate learner and explorer in the realms of technology, constantly seekin
 - [mobile-piscine](https://github.com/42-cursus/mobile-piscine): Weather and diary apps with Expo / React Native
 - [web-discovery](https://github.com/42-cursus/web-discovery): Web discovery piscine
 - [testers](https://github.com/42-cursus/testers): Testers for school projects
-- [cheat-sheet](https://github.com/42-cursus/cheat-sheet): C function and project notes
-- [lock-block](https://github.com/42-cursus/lock-block): Custom lock screen (slock fork)
